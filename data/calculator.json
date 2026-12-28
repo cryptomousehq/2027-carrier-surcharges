@@ -1,0 +1,46 @@
+{
+  "verified": "2026-12-24",
+  "currency": "USD",
+  "interactive_tool": "https://crypto-mouse.com/carrier-surcharge-sheet/",
+  "carriers": {
+    "ups": {
+      "name": "UPS Ground",
+      "effective_date": "2026-12-21",
+      "gri": "ups_gri",
+      "residential": "ups_residential",
+      "das": "ups_das",
+      "extended_das": "ups_edas",
+      "additional_handling": "ups_ah_model",
+      "fuel": "ups_fuel"
+    },
+    "fedex": {
+      "name": "FedEx Ground / Home",
+      "effective_date": "2027-01-04",
+      "gri": "fedex_gri",
+      "residential": "fedex_residential",
+      "das": "fedex_das",
+      "extended_das": "fedex_edas",
+      "additional_handling": "fedex_ah_model",
+      "fuel": "fedex_fuel"
+    },
+    "usps": {
+      "name": "USPS Ground Advantage / Priority",
+      "effective_date": "2027-01-17",
+      "gri": "usps_gri",
+      "residential": "usps_residential",
+      "das": "usps_das",
+      "extended_das": "usps_edas",
+      "additional_handling": "usps_ah_model",
+      "fuel": "usps_fuel"
+    }
+  },
+  "default_inputs": {
+    "base": 9.5,
+    "monthly_parcels": 400,
+    "average_order_value": 65,
+    "residential_pct": 85,
+    "das_pct": 25,
+    "extended_das_pct": 8,
+    "additional_handling_pct": 5
+  }
+}

@@ -1,0 +1,25 @@
+id,carrier,item,zone,unit,value_2026,value_2027,effective_date,basis,source_url,notes
+ups_gri,UPS,General rate increase,,percent,,5.9,2026-12-21,calculator_default,,Headline 2027 increase used by the CryptoMouse calculator.
+ups_residential,UPS,Ground Residential,,USD,6.5,7.1,2026-12-21,published,https://assets.ups.com/adobe/assets/urn%3Aaaid%3Aaem%3A1ef72ab1-a7b1-49b9-b295-a1a8d376e78a/original/as/preview-changes-package-value-added-services-other-charges.pdf,
+ups_das,UPS,Ground Residential DAS,,USD,6.55,7.15,2026-12-21,published,https://assets.ups.com/adobe/assets/urn%3Aaaid%3Aaem%3A1ef72ab1-a7b1-49b9-b295-a1a8d376e78a/original/as/preview-changes-package-value-added-services-other-charges.pdf,
+ups_edas,UPS,Ground Residential Extended DAS,,USD,8.85,9.65,2026-12-21,published,https://assets.ups.com/adobe/assets/urn%3Aaaid%3Aaem%3A1ef72ab1-a7b1-49b9-b295-a1a8d376e78a/original/as/preview-changes-package-value-added-services-other-charges.pdf,
+ups_ah_weight_z2,UPS,Additional Handling – Weight,2,USD,46.5,50.5,2026-12-21,published,https://assets.ups.com/adobe/assets/urn%3Aaaid%3Aaem%3A1ef72ab1-a7b1-49b9-b295-a1a8d376e78a/original/as/preview-changes-package-value-added-services-other-charges.pdf,
+ups_ah_weight_z7,UPS,Additional Handling – Weight,7+,USD,58.75,63.75,2026-12-21,published,https://assets.ups.com/adobe/assets/urn%3Aaaid%3Aaem%3A1ef72ab1-a7b1-49b9-b295-a1a8d376e78a/original/as/preview-changes-package-value-added-services-other-charges.pdf,
+ups_ah_model,UPS,Additional Handling – Dimensions,3-4,USD,33.25,36.25,2026-12-21,published,https://assets.ups.com/adobe/assets/urn%3Aaaid%3Aaem%3A1ef72ab1-a7b1-49b9-b295-a1a8d376e78a/original/as/preview-changes-package-value-added-services-other-charges.pdf,Default Additional Handling value in the CryptoMouse calculator.
+ups_fuel,UPS,Fuel surcharge,,percent,28.5,28.5,2026-12-21,calculator_default,,Editable calculator default; the tool does not cite a separate UPS fuel source.
+fedex_gri,FedEx,General rate increase,,percent,,5.9,2027-01-04,calculator_default,,Headline 2027 increase used by the CryptoMouse calculator.
+fedex_residential,FedEx,Ground Residential,,USD,6.45,6.9,2027-01-04,published,https://www.fedex.com/content/dam/fedex/us-united-states/services/surcharge_and_fee_changes_2027.pdf,
+fedex_das,FedEx,Ground Residential DAS,,USD,6.6,7.0,2027-01-04,published,https://www.fedex.com/content/dam/fedex/us-united-states/services/surcharge_and_fee_changes_2027.pdf,Used by the CryptoMouse calculator.
+fedex_edas,FedEx,Extended Residential DAS,,USD,8.8,9.6,2027-01-04,published,https://www.fedex.com/content/dam/fedex/us-united-states/services/surcharge_and_fee_changes_2027.pdf,
+fedex_ah_model,FedEx,Additional Handling calculator default,,USD,33.0,36.0,2027-01-04,calculator_default,,Model default only; does not correspond to a single published FedEx Additional Handling rate.
+fedex_ah_min_weight,FedEx,Additional Handling – Dimension minimum billable weight,,lb,40,50,2027-01-18,published,https://www.fedex.com/en-us/shipping/rate-changes.html,Not used in the blended-cost calculation.
+fedex_paper_document,FedEx,Paper Document Fee,,USD,,25,2027-01-18,published,https://www.fedex.com/en-us/shipping/rate-changes.html,
+fedex_paper_awb,FedEx,Paper Air Waybill Fee,,USD,,5,2027-01-18,published,https://www.fedex.com/en-us/shipping/rate-changes.html,
+fedex_fuel,FedEx,Ground / Home Delivery fuel surcharge,,percent,28.25,28.25,2026-12-21,published,https://www.fedex.com/en-us/shipping/fuel-surcharge.html,"Weekly rate for Dec 21–27, 2026; the calculator reuses it as the 2027 default."
+fedex_fuel_air,FedEx,Air / other fuel surcharge,,percent,28.5,,2026-12-21,published,https://www.fedex.com/en-us/shipping/fuel-surcharge.html,"Weekly rate for Dec 21–27, 2026; reference only."
+usps_gri,USPS,Average domestic price increase,,percent,,5.9,2027-01-17,published,https://about.usps.com/newsroom/national-releases/2026/1112-usps-recommends-shipping-price-adjustments-for-2027.htm,
+usps_fuel,USPS,Domestic fuel surcharge,,percent,8.0,11.0,2027-01-17,published,https://about.usps.com/newsroom/national-releases/2026/1112-usps-recommends-shipping-price-adjustments-for-2027.htm,2026: temporary 8%. 2027: permanent 8% + 3% = 11%; to be reevaluated July 2027.
+usps_residential,USPS,Ground Residential,,USD,0,0,2027-01-17,calculator_default,,Modeled as zero in the CryptoMouse calculator.
+usps_das,USPS,Ground Residential DAS,,USD,0,0,2027-01-17,calculator_default,,Modeled as zero in the CryptoMouse calculator.
+usps_edas,USPS,Ground Residential Extended DAS,,USD,0,0,2027-01-17,calculator_default,,Modeled as zero in the CryptoMouse calculator.
+usps_ah_model,USPS,Additional Handling,,USD,0,0,2027-01-17,calculator_default,,Modeled as zero in the CryptoMouse calculator.

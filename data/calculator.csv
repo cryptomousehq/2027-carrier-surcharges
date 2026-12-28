@@ -1,0 +1,26 @@
+carrier,name,effective_date,setting,value
+ups,UPS Ground,2026-12-21,gri,ups_gri
+ups,UPS Ground,2026-12-21,residential,ups_residential
+ups,UPS Ground,2026-12-21,das,ups_das
+ups,UPS Ground,2026-12-21,extended_das,ups_edas
+ups,UPS Ground,2026-12-21,additional_handling,ups_ah_model
+ups,UPS Ground,2026-12-21,fuel,ups_fuel
+fedex,FedEx Ground / Home,2027-01-04,gri,fedex_gri
+fedex,FedEx Ground / Home,2027-01-04,residential,fedex_residential
+fedex,FedEx Ground / Home,2027-01-04,das,fedex_das
+fedex,FedEx Ground / Home,2027-01-04,extended_das,fedex_edas
+fedex,FedEx Ground / Home,2027-01-04,additional_handling,fedex_ah_model
+fedex,FedEx Ground / Home,2027-01-04,fuel,fedex_fuel
+usps,USPS Ground Advantage / Priority,2027-01-17,gri,usps_gri
+usps,USPS Ground Advantage / Priority,2027-01-17,residential,usps_residential
+usps,USPS Ground Advantage / Priority,2027-01-17,das,usps_das
+usps,USPS Ground Advantage / Priority,2027-01-17,extended_das,usps_edas
+usps,USPS Ground Advantage / Priority,2027-01-17,additional_handling,usps_ah_model
+usps,USPS Ground Advantage / Priority,2027-01-17,fuel,usps_fuel
+all,All carriers,,default_base,9.5
+all,All carriers,,default_monthly_parcels,400
+all,All carriers,,default_average_order_value,65
+all,All carriers,,default_residential_pct,85
+all,All carriers,,default_das_pct,25
+all,All carriers,,default_extended_das_pct,8
+all,All carriers,,default_additional_handling_pct,5

@@ -1,0 +1,37 @@
+{
+  "verified": "2026-12-24",
+  "currency": "USD",
+  "interactive_tool": "https://crypto-mouse.com/carrier-surcharge-sheet/",
+  "sources": [
+    {
+      "id": "ups",
+      "title": "UPS 2027 Revised Value-Added Services & Other Charges PDF",
+      "url": "https://assets.ups.com/adobe/assets/urn%3Aaaid%3Aaem%3A1ef72ab1-a7b1-49b9-b295-a1a8d376e78a/original/as/preview-changes-package-value-added-services-other-charges.pdf",
+      "verified": "2026-12-24"
+    },
+    {
+      "id": "fedex_changes",
+      "title": "FedEx Shipping Rate Changes",
+      "url": "https://www.fedex.com/en-us/shipping/rate-changes.html",
+      "verified": "2026-12-24"
+    },
+    {
+      "id": "fedex",
+      "title": "FedEx 2027 Surcharge and Fee Changes PDF",
+      "url": "https://www.fedex.com/content/dam/fedex/us-united-states/services/surcharge_and_fee_changes_2027.pdf",
+      "verified": "2026-12-24"
+    },
+    {
+      "id": "fedex_fuel",
+      "title": "FedEx Weekly Fuel Surcharge Changes",
+      "url": "https://www.fedex.com/en-us/shipping/fuel-surcharge.html",
+      "verified": "2026-12-24"
+    },
+    {
+      "id": "usps",
+      "title": "USPS Newsroom — 2027 Shipping Price Adjustments",
+      "url": "https://about.usps.com/newsroom/national-releases/2026/1112-usps-recommends-shipping-price-adjustments-for-2027.htm",
+      "verified": "2026-12-24"
+    }
+  ]
+}
