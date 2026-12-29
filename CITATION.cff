@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data or software, please cite it as below."
+type: software
+title: "2027 Carrier Surcharges"
+authors:
+  - name: "CryptoMouse"
+url: "https://crypto-mouse.com/carrier-surcharge-sheet/"
+repository-code: "https://github.com/cryptomousehq/2027-carrier-surcharges"
+version: "1.0.0"
+date-released: 2026-12-28
+license: MIT
+keywords:
+  - shipping
+  - carrier-surcharges
+  - ups
+  - fedex
+  - usps
+  - ecommerce
+  - dataset
+  - python
